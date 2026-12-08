@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0-ptu.13371922",
-  "keyCount": 5188,
+  "version": "5.0.0-ptu.13381898",
+  "keyCount": 5189,
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": "[DESTINATION] Errand",
     "roughready_delivery_station_title_001": "[DESTINATION] Stroll",
@@ -2922,6 +2922,7 @@
     "vehicle_NameDRAK_Cutlass_Black_PYAM_Exec": "Cutlass Black PYAM Exec",
     "vehicle_NameDRAK_Cutlass_Blue": "Drake Cutlass Blue",
     "vehicle_NameANVL_Lightning_F8C_PYAM_Exec": "F8C Lightning PYAM Exec",
+    "vehicle_NameORIG_M80_Collector_Stealth": "Origin M80 Wikelo Sneak Special",
     "vehicle_NameRSI_Meteor": "RSI Meteor",
     "vehicle_NameRSI_Meteor_Collector_Military": "RSI Meteor PYAM Exec",
     "vehicle_NameRSI_Meteor_Collector_Stealth": "RSI Meteor Wikelo Sneak Special",
@@ -5115,9 +5116,9 @@
     "items_commodities_bexalite": "Bexalite",
     "items_commodities_hephaestanite": "Hephaestanite",
     "items_commodities_beryl": "Beryl",
-    "items_commodities_hadanite": "Hadanite",
     "items_commodities_aslarite": "Aslarite",
     "items_commodities_torite": "Torite",
+    "items_commodities_hadanite": "Hadanite",
     "items_commodities_lindinium": "Lindinium",
     "items_commodities_stileron": "Stileron",
     "items_commodities_riccite": "Riccite",
@@ -9152,10 +9153,10 @@
       "ReputationRank": "@RepScope_Contractor_Rank2"
     },
     "Northrock_DestroyItems_Gas_Hostiles_M_Title_001": {
-      "ReputationRank": "@RepScope_Contractor_Rank0"
+      "ReputationRank": "@RepScope_Contractor_Rank1"
     },
     "Northrock_DestroyItems_Gas_Hostiles_M_Desc_001": {
-      "ReputationRank": "@RepScope_Contractor_Rank0"
+      "ReputationRank": "@RepScope_Contractor_Rank1"
     },
     "InterSec_KillShip_Vanduul_Title_Super_001": {
       "Danger": "@hurston_danger_009",
