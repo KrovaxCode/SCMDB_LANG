@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0-ptu.13392454",
-  "keyCount": 5190,
+  "version": "5.0.0-ptu.13405004",
+  "keyCount": 5198,
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": "[DESTINATION] Errand",
     "roughready_delivery_station_title_001": "[DESTINATION] Stroll",
@@ -952,6 +952,7 @@
     "Local_CourierSingle_Title_004": "Tiny Box Delivery",
     "Local_CourierSingleToMulti_2Items_Title_004": "Tiny Two-Stop Delivery",
     "TheCollector_Recipes_Title_aparGatlingGun": "Too Much Gun",
+    "Hockrow_RecoverItem_Teachs_Title_001": "Tools Stolen from Teach's",
     "Eckhart_EscortShips_S_title": "Top Tier Operator Needed",
     "Foxwell_EliminateSpecific_title_001": "Track Down [TARGET]",
     "EckhartSecurity_Locate_KillSingle_VE_Title_001": "Track Down [TARGET]",
@@ -974,7 +975,6 @@
     "Cornerstone_DownloadData_E_Title_001": "Updated Status Report",
     "TheCollector_Ships_Intrepid_TItle": "Upgrade Intrepid",
     "Foxwell_X2_ShipDefend_Title": "Urgent - Ship Under XenoThreat Attack",
-    "UWC_Refuelling_BespokeCapital_Title": "URGENT CAPITAL FLEET REFUEL",
     "UWC_Refueling_multiple_med_title_001": "URGENT CONVOY REFUEL",
     "Local_ResourceGathering_FPSMining_MediumQuantity_Title_001": "Urgent Re-supply Needed",
     "Local_ResourceGathering_Fauna_MediumQuantity_Title_002": "Urgent Wellness Re-Supply",
@@ -2008,6 +2008,7 @@
     "Local_CourierSingle_Desc_004": "Hi there,\\n\\nI need someone to run a package for me, any takers? Need them picked up from <EM4>[LOCATION]</EM4> and delivered to <EM4>[DESTINATION]</EM4>.\\n\\nThank you,\\n[OWNER]",
     "Local_CourierSingleToMulti_2Items_Desc_004": "Hello,\\n\\nIf anyone's available, I need someone to grab some packages from <EM4>[LOCATION]</EM4> and deliver them to a couple of local addresses.\\n\\nThanks,\\n[OWNER]",
     "TheCollector_Recipes_Desc_aparGatlingGun": "This gun is very big and very loud. Wikelo love it. Made it extra bright so that everyone can see how special this gun is. I think you will like this so bring me trade.",
+    "Hockrow_RecoverItem_Teachs_Desc_001": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>[LOCATION]</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety.",
     "Eckhart_EscortShips_S_desc": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = [APPROVAL_CODE]\\n\\nFOR IMMEDIATE PROCESSING\\n\\nThis contract should only be considered by the most capable of pilots. A highly valued client is currently under attack at <EM4>[LOCATION]</EM4> and requires immediate extraction. They’re sitting in the hangar ready to leave, but are unable to move until the hostile ships in the area have been neutralized. \\n\\nI don’t see the outlaws stopping any time soon and our client’s reporting they’re packing high-grade weaponry on their ships. This will be a test of your skill as much as your endurance. Assemble whoever you need and head there immediately to assist them.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
     "Foxwell_EliminateSpecific_desc_001": "Looking to execute a bounty on <EM4>[TARGET]</EM4>. We’ve learned that they’re currently hiding out with some confederates at <EM4>[LOCATION]</EM4>. \\n\\nI’d be prepared to deal with the lowlifes hanging around <EM4>[TARGET]</EM4>, but our only real concern is that you land the target. \\n    \\n\\nEugene Walton\\nFoxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
     "EckhartSecurity_Locate_KillSingle_VE_Desc_001": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = RA-65\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAn important client of ours is laid out in a hospital bed at the moment thanks to a real lowlife named <EM4>[TARGET]</EM4>. We haven't been able to track them down yet, but got a good lead that they might be near <EM4>[LOCATION]</EM4>. \\n\\nIf they are in the area, the <EM4>Biosign Monitor</EM4> there will confirm it and give you their coordinates. Then you just need to take the bastard out.\\n \\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
@@ -2030,7 +2031,6 @@
     "Cornerstone_DownloadData_E_Desc_001": "Alright,\\n\\nWe've been contracted by the folk over at <EM4>[LOCATION]</EM4> to look after their infrastructure there, but in order to make sure everything's tiptop we first need an accurate picture of the state of things.\\n\\nYou'll be putting together an update status report for us by grabbing the latest diagnostics data onsite. Once you have a current download, you can drop the data off at <EM4>[DESTINATION]</EM4>. Job's a good 'un.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
     "TheCollector_Ships_Intrepid_Desc": "If you are looking for Intrepid ship that more intrepid. Wikelo can help. Bring things and you will get special touches on ship by Wikelo and pretty new coat to it. Bye.",
     "Foxwell_X2_ShipDefend_Desc": "A distress beacon came in from <EM4>[LOCATION]</EM4> about a ship under attack from XenoThreat. The pilot reports that their shields are failing and they can't outrun the attackers.\\n\\nThe ship's a <EM4>[SHIP]</EM4>, but the pilot's Human, which  according to XenoThreat's twisted way of thinking, makes them a traitor to Humanity and a target for their hate.\\n\\nWe're looking for operators to head out there and do some good.\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-    "UWC_Refuelling_BespokeCapital_Desc": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>[LOCATION]</EM4>. A strike force led by a [SHIP] just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need [FUELTYPE] asap and will pay [REFUELREQUEST] for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
     "UWC_Refueling_multiple_med_desc_001": "Hey again,\\n\\nI've got a beacon at <EM4>[LOCATION]</EM4> and this one's a bit more complicated than usual. Got small convoy of ships requesting [FUELTYPE]. Impressive coordination and lack of planning to all need refueling at the same time. \\n\\nThe client will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nHopefully since the area they're in is pretty safe, there shouldn't be too much trouble lurking, but these days you never know. Wouldn't hurt to get them back flying again as quick as you're able.\\n\\nHappy trails,\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
     "Local_ResourceGathering_FPSMining_MediumQuantity_Desc_001": "Don't know how it happened but we've hit the bottom of our inventory of Aphorite, so we're looking for someone who can make a delivery to <EM4>[DESTINATION]</EM4> to replenish it.\\n\\nReach out if you can help.\\n\\nThanks,\\n<EM4>[OWNER]</EM4>",
     "Local_ResourceGathering_Fauna_MediumQuantity_Desc_002": "We're a community holistic wellness group specializing in combat injuries. Our Kopion Horn stock is running low and we're looking for someone who can re-supply us at <EM4>[DESTINATION]</EM4> before it runs out completely. If you can help out, please get in touch.\\n\\nThanks in advance,\\n<EM4>[OWNER]</EM4>",
@@ -3359,9 +3359,13 @@
     "_noloc_item_Gallant \"Warhawk\" Rifle": "Gallant \"Warhawk\" Rifle",
     "_noloc_item_Gallant Rifle": "Gallant Rifle",
     "_noloc_item_Havoc Scattergun": "Havoc Scattergun",
+    "_noloc_item_Hellion \"Adder Camo\" Pistol": "Hellion \"Adder Camo\" Pistol",
+    "_noloc_item_Hellion \"Copse Camo\" Pistol": "Hellion \"Copse Camo\" Pistol",
+    "_noloc_item_Hellion \"Dire Camo\" Pistol": "Hellion \"Dire Camo\" Pistol",
     "_noloc_item_Hellion \"Esquire\" Pistol": "Hellion \"Esquire\" Pistol",
     "_noloc_item_Hellion \"Goodnite\" Pistol": "Hellion \"Goodnite\" Pistol",
     "_noloc_item_Hellion \"Primetime\" Pistol": "Hellion \"Primetime\" Pistol",
+    "_noloc_item_Hellion \"Urban Camo\" Pistol": "Hellion \"Urban Camo\" Pistol",
     "_noloc_item_Hellion Pistol": "Hellion Pistol",
     "_noloc_item_Hellion Scattergun": "Hellion Scattergun",
     "_noloc_item_Karna \"Alpine Sunset\" Rifle": "Karna \"Alpine Sunset\" Rifle",
@@ -3404,10 +3408,14 @@
     "_noloc_item_MVSA Cannon": "MVSA Cannon",
     "_noloc_item_Mantis GT-220 Gatling": "Mantis GT-220 Gatling",
     "_noloc_item_MaxLift Tractor Beam": "MaxLift Tractor Beam",
+    "_noloc_item_Model-K2 \"Adder Camo\" Rifle": "Model-K2 \"Adder Camo\" Rifle",
+    "_noloc_item_Model-K2 \"Copse Camo\" Rifle": "Model-K2 \"Copse Camo\" Rifle",
     "_noloc_item_Model-K2 \"Dark Gray\" Rifle": "Model-K2 \"Dark Gray\" Rifle",
     "_noloc_item_Model-K2 \"Dark Matter\" Rifle": "Model-K2 \"Dark Matter\" Rifle",
+    "_noloc_item_Model-K2 \"Dire Camo\" Rifle": "Model-K2 \"Dire Camo\" Rifle",
     "_noloc_item_Model-K2 \"Metallic Gray\" Rifle": "Model-K2 \"Metallic Gray\" Rifle",
     "_noloc_item_Model-K2 \"Red and Black\" Rifle": "Model-K2 \"Red and Black\" Rifle",
+    "_noloc_item_Model-K2 \"Urban Camo\" Rifle": "Model-K2 \"Urban Camo\" Rifle",
     "_noloc_item_Model-K2 Rifle": "Model-K2 Rifle",
     "_noloc_item_NDB-26 Repeater": "NDB-26 Repeater",
     "_noloc_item_NDB-28 Repeater": "NDB-28 Repeater",
@@ -7065,6 +7073,8 @@
     "TheCollector_Recipes_Desc_aparGatlingGun": "This gun is very big and very loud. Wikelo love it. Made it extra bright so that everyone can see how special this gun is. I think you will like this so bring me trade.",
     "BitZeros_blackbox_M_Title_001": "Too Smart For Our Own Good",
     "BitZeros_blackbox_M_Desc_001": "We were a little too smart with this one and it’s kinda backfired. Sometimes you gotta dream big, you know? Anyway. we were looking to move some encrypted data to one of our data havens and decided to hide it in a ship’s blackbox. They filled the ship with “valuable” stuff as a decoy in case it got attacked. The plan worked a little too well and the cargo might have attracted the wrong kind of attention. They stole all the cargo but missed the blackbox. Bad news is the ship is now swarming with outlaws.\\n\\nThe data on that blackbox is useless to them, but we need it. If you can get it back for us, we can give you a nice cut from what we make. Seems like a fair deal, right?\\n\\nHead to <EM4>~mission(Location|Address)</EM4> and after you’ve done your thing take the flight recorder to <EM4>~mission(Destination|Target|Address)</EM4>.\\n\\n-Bit Zeros",
+    "Hockrow_RecoverItem_Teachs_Title_001": "Tools Stolen from Teach's",
+    "Hockrow_RecoverItem_Teachs_Desc_001": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>~mission(Location|Address)</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety.",
     "Eckhart_EscortShips_S_title": "Top Tier Operator Needed",
     "Eckhart_EscortShips_S_desc": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Escort Ship\\nApproval code: = ~mission(ApprovalCode)\\n\\nFOR IMMEDIATE PROCESSING\\n\\nThis contract should only be considered by the most capable of pilots. A highly valued client is currently under attack at <EM4>~mission(Location|Address)</EM4> and requires immediate extraction. They’re sitting in the hangar ready to leave, but are unable to move until the hostile ships in the area have been neutralized. \\n\\nI don’t see the outlaws stopping any time soon and our client’s reporting they’re packing high-grade weaponry on their ships. This will be a test of your skill as much as your endurance. Assemble whoever you need and head there immediately to assist them.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
     "Foxwell_EliminateSpecific_title_001": "Track Down ~mission(TargetName)",
@@ -7109,8 +7119,6 @@
     "TheCollector_Ships_Intrepid_Desc": "If you are looking for Intrepid ship that more intrepid. Wikelo can help. Bring things and you will get special touches on ship by Wikelo and pretty new coat to it. Bye.",
     "Foxwell_X2_ShipDefend_Title": "Urgent - Ship Under XenoThreat Attack",
     "Foxwell_X2_ShipDefend_Desc": "A distress beacon came in from <EM4>~mission(Location|Address)</EM4> about a ship under attack from XenoThreat. The pilot reports that their shields are failing and they can't outrun the attackers.\\n\\nThe ship's a <EM4>~mission(Ship)</EM4>, but the pilot's Human, which  according to XenoThreat's twisted way of thinking, makes them a traitor to Humanity and a target for their hate.\\n\\nWe're looking for operators to head out there and do some good.\\n\\nEugene Walton\\nDispatcher, Foxwell Enforcement\\n'Security, Your Way'\\n\\nFoxwell Enforcement is a bonded security specialist licensed to operate throughout the UEE. We are always looking for new operators to join our family. If you or anyone you know is interested, please reach out to one of our contract representatives.",
-    "UWC_Refuelling_BespokeCapital_Title": "URGENT CAPITAL FLEET REFUEL",
-    "UWC_Refuelling_BespokeCapital_Desc": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>~mission(Location|Address)</EM4>. A strike force led by a ~mission(Ship) just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need ~mission(FuelType) asap and will pay ~mission(RefuelRequest) for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
     "UWC_Refueling_multiple_med_title_001": "URGENT CONVOY REFUEL",
     "UWC_Refueling_multiple_med_desc_001": "Hey again,\\n\\nI've got a beacon at <EM4>~mission(Location|Address)</EM4> and this one's a bit more complicated than usual. Got small convoy of ships requesting ~mission(FuelType). Impressive coordination and lack of planning to all need refueling at the same time. \\n\\nThe client will pay you at the rate of ~mission(RefuelRequest), and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nHopefully since the area they're in is pretty safe, there shouldn't be too much trouble lurking, but these days you never know. Wouldn't hurt to get them back flying again as quick as you're able.\\n\\nHappy trails,\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
     "Local_ResourceGathering_FPSMining_MediumQuantity_Title_001": "Urgent Re-supply Needed",
@@ -8744,13 +8752,13 @@
       "ReputationRank": "@RepScope_Contractor_Rank5"
     },
     "UWC_Refueling_high_title_001": {
-      "FuelType": "@FuelType_Both",
-      "RefuelRequest": "@RefuelRequest_Both",
+      "FuelType": "@FuelType_Hydrogen",
+      "RefuelRequest": "@RefuelRequest_Hydrogen",
       "ReputationRank": "@RepScope_Contractor_Rank5"
     },
     "UWC_Refueling_high_desc_001": {
-      "FuelType": "@FuelType_Both",
-      "RefuelRequest": "@RefuelRequest_Both",
+      "FuelType": "@FuelType_Hydrogen",
+      "RefuelRequest": "@RefuelRequest_Hydrogen",
       "ReputationRank": "@RepScope_Contractor_Rank5"
     },
     "CFP_RecoverCargo_Hard_Title": {
@@ -13530,6 +13538,12 @@
       "Contractor|BlackBoxRecoverTitleMedium": "@BitZeros_blackbox_M_Title_001",
       "Contractor|BlackBoxRecoverDescriptionMedium": "@BitZeros_blackbox_M_Desc_001"
     },
+    "Hockrow_RecoverItem_Teachs_Title_001": {
+      "ReputationRank": "@RepScope_Contractor_Rank0"
+    },
+    "Hockrow_RecoverItem_Teachs_Desc_001": {
+      "ReputationRank": "@RepScope_Contractor_Rank0"
+    },
     "Eckhart_EscortShips_S_title": {
       "ReputationRank": "@RepScope_Contractor_Rank5",
       "ScripAmount": "9"
@@ -13659,16 +13673,6 @@
     },
     "Foxwell_X2_ShipDefend_Desc": {
       "ReputationRank": "@RepScope_Contractor_Rank0"
-    },
-    "UWC_Refuelling_BespokeCapital_Title": {
-      "FuelType": "@FuelType_Both",
-      "RefuelRequest": "@RefuelRequest_Both",
-      "ReputationRank": "@RepScope_Contractor_Rank6"
-    },
-    "UWC_Refuelling_BespokeCapital_Desc": {
-      "FuelType": "@FuelType_Both",
-      "RefuelRequest": "@RefuelRequest_Both",
-      "ReputationRank": "@RepScope_Contractor_Rank6"
     },
     "UWC_Refueling_multiple_med_title_001": {
       "FuelType": "@FuelType_Both",
