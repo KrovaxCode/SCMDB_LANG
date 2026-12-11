@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0-ptu.13405004",
-  "keyCount": 5198,
+  "version": "5.0.0-ptu.13416434",
+  "keyCount": 5203,
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": "[DESTINATION] Errand",
     "roughready_delivery_station_title_001": "[DESTINATION] Stroll",
@@ -3514,9 +3514,14 @@
     "_noloc_item_Tripledown Pistol": "Tripledown Pistol",
     "_noloc_item_Vendetta \"Snow Camo\" HMG": "Vendetta \"Snow Camo\" HMG",
     "_noloc_item_Vendetta HMG": "Vendetta HMG",
+    "_noloc_item_Verdict \"Adder Camo\" LMG": "Verdict \"Adder Camo\" LMG",
     "_noloc_item_Verdict \"Barricade\" LMG": "Verdict \"Barricade\" LMG",
+    "_noloc_item_Verdict \"Copse Camo\" LMG": "Verdict \"Copse Camo\" LMG",
+    "_noloc_item_Verdict \"Derivation\" LMG": "Verdict \"Derivation\" LMG",
+    "_noloc_item_Verdict \"Dire Camo\" LMG": "Verdict \"Dire Camo\" LMG",
     "_noloc_item_Verdict \"Memoir\" LMG": "Verdict \"Memoir\" LMG",
     "_noloc_item_Verdict \"Rancor\" LMG": "Verdict \"Rancor\" LMG",
+    "_noloc_item_Verdict \"Urban Camo\" LMG": "Verdict \"Urban Camo\" LMG",
     "_noloc_item_Verdict LMG": "Verdict LMG",
     "_noloc_item_YellowJacket GT-210 Gatling": "YellowJacket GT-210 Gatling",
     "_noloc_item_Yubarev \"Igniter\" Pistol": "Yubarev \"Igniter\" Pistol",
@@ -5039,9 +5044,9 @@
     "items_commodities_copper": "Copper",
     "items_commodities_kopionhorn_irradiated": "Irradiated Kopion Horn",
     "items_commodities_savrilium": "Savrilium",
-    "items_commodities_marokgem": "Marok Gem",
     "items_commodities_gatalafungi": "Gatala Fungi",
     "items_commodities_pouchweed": "Pouchweed",
+    "items_commodities_marokgem": "Marok Gem",
     "items_commodities_quasigrazeregg": "Desert Quasi Grazer Egg",
     "items_commodities_sunsetberry": "Sunset Berries",
     "items_commodities_rantadung": "Ranta Dung",
@@ -13539,10 +13544,10 @@
       "Contractor|BlackBoxRecoverDescriptionMedium": "@BitZeros_blackbox_M_Desc_001"
     },
     "Hockrow_RecoverItem_Teachs_Title_001": {
-      "ReputationRank": "@RepScope_Contractor_Rank0"
+      "ReputationRank": "@RepScope_Contractor_Rank4"
     },
     "Hockrow_RecoverItem_Teachs_Desc_001": {
-      "ReputationRank": "@RepScope_Contractor_Rank0"
+      "ReputationRank": "@RepScope_Contractor_Rank4"
     },
     "Eckhart_EscortShips_S_title": {
       "ReputationRank": "@RepScope_Contractor_Rank5",
