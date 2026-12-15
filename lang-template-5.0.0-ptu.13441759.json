@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13429580",
+  "version": "5.0.0-ptu.13441759",
   "keyCount": 5210,
   "keys": {
     "Headhunters_Delivery_Outpost_title_001": "[DESTINATION] Errand",
@@ -2907,9 +2907,9 @@
     "vehicle_NameRSI_Aurora_MR": "RSI Aurora Mk I MR",
     "vehicle_NameANVL_Hornet_F7A_Mk2": "Anvil F7A Hornet Mk II",
     "vehicle_NameESPR_Stinger": "Esperia Stinger",
-    "vehicle_NameMisc_Fury": "Mirai Fury",
     "vehicle_NameDRAK_Cutlass_Red": "Drake Cutlass Red",
     "vehicle_Nameprobe_comms_1_a": "CHCO Auris PDC Monitor",
+    "vehicle_NameMisc_Fury": "Mirai Fury",
     "vehicle_NameANVL_Hornet_F7A": "Anvil F7A Hornet Mk I",
     "vehicle_NameVNCL_Stinger": "Vanduul Stinger",
     "vehicle_NameVNCL_Mauler": "Vanduul Mauler Destroyer",
